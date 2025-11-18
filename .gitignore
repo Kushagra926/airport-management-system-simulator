@@ -1,0 +1,53 @@
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+dist/
+build/
+.env
+.env.local
+.env.*.local
+
+# Logs
+logs
+*.log
+log.txt
+*.pid
+*.seed
+
+# Docker
+docker-compose.override.yml
+docker-data/
+*.tar
+*.img
+
+# Kafka Data
+kafka-data/
+zookeeper-data/
+
+# Redis Data
+dump.rdb
+
+# Postgres Data
+pgdata/
+
+# VSCode
+.vscode/
+
+# IntelliJ / JetBrains
+.idea/
+*.iml
+out/
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Temporary files
+temp/
+tmp/
+*.tmp
+
+# Generated files
+coverage/
