@@ -1,0 +1,32 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "services", "services", "{5854FF58-B8C5-05C6-5BF2-ACE42193F22B}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "ats-service", "ats-service", "{00AA3BE0-C485-F128-4466-D79C3F064B9A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ATSService", "services\ats-service\ATSService\ATSService.csproj", "{EE77A76A-B89A-3A30-F670-4930A79533D4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EE77A76A-B89A-3A30-F670-4930A79533D4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EE77A76A-B89A-3A30-F670-4930A79533D4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EE77A76A-B89A-3A30-F670-4930A79533D4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EE77A76A-B89A-3A30-F670-4930A79533D4}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{00AA3BE0-C485-F128-4466-D79C3F064B9A} = {5854FF58-B8C5-05C6-5BF2-ACE42193F22B}
+		{EE77A76A-B89A-3A30-F670-4930A79533D4} = {00AA3BE0-C485-F128-4466-D79C3F064B9A}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {116CBEED-9978-423E-9986-30757719BB90}
+	EndGlobalSection
+EndGlobal

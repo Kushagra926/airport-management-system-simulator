@@ -1,0 +1,6 @@
+@ATSService_HostAddress = http://localhost:5103
+
+GET {{ATSService_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

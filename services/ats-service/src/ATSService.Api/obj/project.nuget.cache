@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "h9l9z6w8m9M=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\kusha\\airport-simulator\\services\\ats-service\\ATSService\\ATSService.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\kusha\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.6\\microsoft.aspnetcore.openapi.9.0.6.nupkg.sha512",
+    "C:\\Users\\kusha\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512"
+  ],
+  "logs": []
+}
