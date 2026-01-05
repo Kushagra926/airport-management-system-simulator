@@ -1,0 +1,12 @@
+C:\Users\Admin\airport-management-system-simulator\services\ats-service\src\ATSService.Domain\obj\Debug\net9.0\ATSService.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\airport-management-system-simulator\services\ats-service\src\ATSService.Domain\obj\Debug\net9.0\ATSService.Domain.AssemblyInfoInputs.cache
+C:\Users\Admin\airport-management-system-simulator\services\ats-service\src\ATSService.Domain\obj\Debug\net9.0\ATSService.Domain.AssemblyInfo.cs
+C:\Users\Admin\airport-management-system-simulator\services\ats-service\src\ATSService.Domain\obj\Debug\net9.0\ATSService.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Admin\airport-management-system-simulator\services\ats-service\src\ATSService.Domain\obj\Debug\net9.0\ATSService.Domain.sourcelink.json
+C:\Users\Admin\airport-management-system-simulator\services\ats-service\src\ATSService.Domain\bin\Debug\net9.0\ATSService.Domain.deps.json
+C:\Users\Admin\airport-management-system-simulator\services\ats-service\src\ATSService.Domain\bin\Debug\net9.0\ATSService.Domain.dll
+C:\Users\Admin\airport-management-system-simulator\services\ats-service\src\ATSService.Domain\bin\Debug\net9.0\ATSService.Domain.pdb
+C:\Users\Admin\airport-management-system-simulator\services\ats-service\src\ATSService.Domain\obj\Debug\net9.0\ATSService.Domain.dll
+C:\Users\Admin\airport-management-system-simulator\services\ats-service\src\ATSService.Domain\obj\Debug\net9.0\refint\ATSService.Domain.dll
+C:\Users\Admin\airport-management-system-simulator\services\ats-service\src\ATSService.Domain\obj\Debug\net9.0\ATSService.Domain.pdb
+C:\Users\Admin\airport-management-system-simulator\services\ats-service\src\ATSService.Domain\obj\Debug\net9.0\ref\ATSService.Domain.dll

@@ -1,0 +1,6 @@
+C:\Users\Admin\airport-management-system-simulator\services\ats-service\src\ATSService.Application\obj\Debug\net9.0\ATSService.Application.csproj.AssemblyReference.cache
+C:\Users\Admin\airport-management-system-simulator\services\ats-service\src\ATSService.Application\obj\Debug\net9.0\ATSService.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\airport-management-system-simulator\services\ats-service\src\ATSService.Application\obj\Debug\net9.0\ATSService.Application.AssemblyInfoInputs.cache
+C:\Users\Admin\airport-management-system-simulator\services\ats-service\src\ATSService.Application\obj\Debug\net9.0\ATSService.Application.AssemblyInfo.cs
+C:\Users\Admin\airport-management-system-simulator\services\ats-service\src\ATSService.Application\obj\Debug\net9.0\ATSService.Application.csproj.CoreCompileInputs.cache
+C:\Users\Admin\airport-management-system-simulator\services\ats-service\src\ATSService.Application\obj\Debug\net9.0\ATSService.Application.sourcelink.json
